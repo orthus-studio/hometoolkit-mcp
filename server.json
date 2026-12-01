@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.orthus-studio/hometoolkit-mcp",
+  "title": "Home Toolkit",
+  "description": "Free homeowner sizing calculators, 161-brand serial decoders, 321+ error codes, and hazard tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://hometoolkit.org",
+  "repository": {
+    "url": "https://github.com/orthus-studio/hometoolkit-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://hometoolkit.org/hometoolkit/brand-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://hometoolkit.org/hometoolkit/brand-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hometoolkit.org/mcp"
+    }
+  ]
+}
